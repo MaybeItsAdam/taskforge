@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/briefcaseview.tsx","./src/components/filtersidebar.tsx","./src/components/printsheet.tsx","./src/components/scoreboardview.tsx","./src/components/taskbrowser.tsx","./src/components/taskdetaildrawer.tsx","./src/components/waxseal.tsx","./src/utils/filterengine.ts"],"version":"5.8.3"}

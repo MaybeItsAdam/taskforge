@@ -1,0 +1,406 @@
+[
+  {
+    "id": "tf-egg-drop-kitchen",
+    "title": "Save the Egg (No Parachute)",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 5, Episode 1",
+      "wiki_slug": "Throw_an_egg_as_high_as_possible_without_breaking_it"
+    },
+    "objective": "Protect a raw egg so it survives a drop from standing height using only 5 sheets of paper and 1 metre of duct tape. You have 6 minutes to build.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 3,
+      "group_size": {
+        "min": 2,
+        "max": 24,
+        "format": "teams"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 3,
+      "mess_level": 3,
+      "setting": ["indoor", "hall", "outdoor"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "eggs", "qty": 6, "essential": true, "substitutes": ["water balloon"] },
+      { "item": "paper", "qty": 20, "essential": true, "substitutes": ["newspaper"] },
+      { "item": "duct tape", "qty": 1, "essential": true, "substitutes": ["masking tape"] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "pass_fail",
+      "win_condition": "Surviving eggs advance to a higher drop; lightest surviving contraption wins ties.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Lay down a bin bag or newspaper on the drop zone if playing indoors. Pre-measure 1m strips of tape for each team.",
+      "common_loopholes": "Hard-boiling the egg if they have access to a kettle! Keep eggs in the host's custody until the timer starts.",
+      "safety_warning": "Wash hands after handling raw eggs; wipe any spills immediately."
+    },
+    "tags": ["engineering", "eggs", "teams", "classic"]
+  },
+  {
+    "id": "tf-teabag-mug-throw",
+    "title": "The Distant Brew",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 1, Episode 6",
+      "wiki_slug": "Get_a_teabag_into_a_mug_from_the_furthest_distance"
+    },
+    "objective": "Throw a teabag into a mug from the furthest possible distance. You have 5 minutes and unlimited attempts, and you may wet the teabag if you wish.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 16,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 2,
+      "mess_level": 2,
+      "setting": ["indoor", "hall", "outdoor"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "teabags", "qty": 10, "essential": true, "substitutes": ["wrapped sweets"] },
+      { "item": "mug", "qty": 1, "essential": true, "substitutes": ["plastic cup", "bowl"] },
+      { "item": "water", "qty": 1, "essential": false, "substitutes": [] },
+      { "item": "tape measure", "qty": 1, "essential": false, "substitutes": ["string"] }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Furthest successful shot where the teabag stays inside the mug wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Use a sturdy mug (not fragile china) and place it on a tray or towel if players are wetting teabags.",
+      "common_loopholes": "Wetting the teabag makes it heavier and far easier to throw accurately—this is a classic intended discovery!",
+      "safety_warning": "Keep wet teabags away from light-coloured carpets."
+    },
+    "tags": ["precision", "classic", "tie-breaker", "low-cost"]
+  },
+  {
+    "id": "tf-banana-measurement",
+    "title": "Measure the Room in Fruit",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 2, Episode 4",
+      "wiki_slug": "Work_out_the_distance_between_two_points"
+    },
+    "objective": "Determine the exact diagonal length of this room in bananas without using any measuring tape, ruler, or phone. Closest estimate to the true banana-length wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "teams"
+      },
+      "duration_mins": 8,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": ["indoor", "living_room", "hall"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "fruit", "qty": 1, "essential": true, "substitutes": ["banana", "apple"] },
+      { "item": "paper", "qty": 1, "essential": false, "substitutes": [] },
+      { "item": "pen", "qty": 1, "essential": false, "substitutes": [] }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Closest submitted number (to 1 decimal place) to the host's pre-measured diagonal divided by the reference banana wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Measure the room's diagonal and the reference banana's length beforehand so you know the exact answer immediately.",
+      "common_loopholes": "Letting teams physically hold the banana to measure their own shoe length is brilliant—allow them to inspect the banana from the table, or hand each team a piece of string!",
+      "safety_warning": "None."
+    },
+    "tags": ["logic", "low-cost", "no-mess", "teams", "society-friendly"]
+  },
+  {
+    "id": "tf-balloon-keepy-uppy",
+    "title": "No-Hands Keepy-Uppy",
+    "source": {
+      "type": "classic_party",
+      "origin": "House Party Classic",
+      "wiki_slug": null
+    },
+    "objective": "Keep your inflated balloon off the floor for as long as possible without using your hands, arms, or feet. Last balloon airborne wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "live_stage"
+      },
+      "duration_mins": 6,
+      "prep_time_mins": 3,
+      "mess_level": 1,
+      "setting": ["indoor", "living_room", "hall"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "balloons", "qty": 10, "essential": true, "substitutes": [] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Last player whose balloon has not touched the floor (or popped) wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Inflate balloons in advance. Players must clasp their hands behind their backs.",
+      "common_loopholes": "Blowing upward from underneath with your breath is completely legal and looks absurd.",
+      "safety_warning": "Check for latex allergies before running balloon tasks."
+    },
+    "tags": ["physical", "low-cost", "no-mess", "live", "tie-breaker"]
+  },
+  {
+    "id": "tf-card-house-sprint",
+    "title": "Two-Minute House of Cards",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Build the tallest freestanding structure using a single deck of playing cards in 2 minutes. You may not bend, tear, or tape the cards.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 12,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 5,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": ["indoor", "living_room", "hall"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "playing cards", "qty": 2, "essential": true, "substitutes": ["index cards"] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Tallest standing structure 5 seconds after hands-off wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Play on a solid table away from open windows or heavy footsteps.",
+      "common_loopholes": "Using the cardboard card box as a base! Clarify whether the box is allowed.",
+      "safety_warning": "None."
+    },
+    "tags": ["dexterity", "low-cost", "no-mess", "tie-breaker"]
+  },
+  {
+    "id": "tf-water-transfer-spoon",
+    "title": "The Leaky Bucket Relay",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 3, Episode 2",
+      "wiki_slug": "Move_the_water_from_bucket_A_to_bucket_B"
+    },
+    "objective": "Transfer as much water as possible from the full bowl to the empty mug 2 metres away in 90 seconds using only a single teaspoon and a piece of paper.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 16,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 2,
+      "mess_level": 3,
+      "setting": ["indoor", "outdoor"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "water", "qty": 1, "essential": true, "substitutes": [] },
+      { "item": "mug", "qty": 2, "essential": true, "substitutes": ["bowl", "plastic cup"] },
+      { "item": "paper", "qty": 1, "essential": true, "substitutes": [] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Highest water level (or heaviest cup) after 90 seconds wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Place towels under both containers if indoors. Use a kitchen scale to weigh each player's mug for instant objective scoring.",
+      "common_loopholes": "Moving the empty mug next to the full bowl! Unless the task explicitly forbids moving the containers, reward the lateral thinking.",
+      "safety_warning": "Wipe wet floors immediately to avoid slips."
+    },
+    "tags": ["lateral-thinking", "water", "classic", "zero-cost"]
+  },
+  {
+    "id": "tf-duct-tape-wallet",
+    "title": "Haute Couture Hat",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Design and construct the most impressive wearable hat using only newspaper and duct tape in 7 minutes. Model it on a 5-second catwalk for the judge.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 4,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "teams"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 2,
+      "mess_level": 2,
+      "setting": ["indoor", "living_room", "hall"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "paper", "qty": 15, "essential": true, "substitutes": ["newspaper", "foil"] },
+      { "item": "duct tape", "qty": 1, "essential": true, "substitutes": ["masking tape"] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Judge awards 1–5 points for structural ambition, style, and catwalk commitment.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Play dramatic runway music during the final parade. Pairs or teams of 3 work best so one person models while others sculpt.",
+      "common_loopholes": "Taping the hat directly to the model's hair—strictly warn against it!",
+      "safety_warning": "Keep tape off hair and skin."
+    },
+    "tags": ["creative", "low-cost", "teams", "society-friendly", "performance"]
+  },
+  {
+    "id": "tf-potato-golf",
+    "title": "Don't Step on the Red Mat",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 2, Episode 1",
+      "wiki_slug": "Get_this_potato_into_the_golf_hole"
+    },
+    "objective": "Get the potato (or fruit) into the target bowl without touching the taped-off exclusion zone around it. You have 5 minutes. Fastest successful throw or contraption wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 20,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 3,
+      "mess_level": 2,
+      "setting": ["indoor", "hall", "outdoor"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "fruit", "qty": 1, "essential": true, "substitutes": ["potato", "tennis ball"] },
+      { "item": "duct tape", "qty": 1, "essential": true, "substitutes": ["masking tape", "string"] },
+      { "item": "mug", "qty": 1, "essential": true, "substitutes": ["bowl", "bucket"] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Fastest time to land and keep the potato in the bowl without a single toe crossing the exclusion line.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Tape a 2-metre square on the floor with the bowl in the centre. Watch players' feet like a hawk for dramatic disqualifications!",
+      "common_loopholes": "Reaching over the line with a broom or pulling the bowl closer—only disqualify if part of their body touches the floor inside the zone.",
+      "safety_warning": "Use a soft bowl or bucket so flying potatoes don't shatter anything."
+    },
+    "tags": ["precision", "classic", "low-cost", "dramatic"]
+  },
+  {
+    "id": "tf-blind-taste-test",
+    "title": "Mystery Crisps Sommelier",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 4, Episode 6",
+      "wiki_slug": "Identify_the_contents_of_these_bags"
+    },
+    "objective": "While blindfolded, taste 5 numbered flavours of crisps (or sweets) and write down the exact flavour of each. Most correct flavours wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 5,
+      "group_size": {
+        "min": 2,
+        "max": 20,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 10,
+      "prep_time_mins": 5,
+      "mess_level": 2,
+      "setting": ["indoor", "living_room", "hall"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "blindfold", "qty": 1, "essential": true, "substitutes": ["scarf"] },
+      { "item": "paper", "qty": 5, "essential": true, "substitutes": ["napkins"] },
+      { "item": "pen", "qty": 1, "essential": true, "substitutes": [] }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Highest number of correctly identified flavours out of 5 wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Buy a multipack of 5–6 distinct crisp flavours and portion them onto numbered napkins out of sight. Keep a master key!",
+      "common_loopholes": "Smelling the crisps is totally fair game—it's harder than it looks without seeing the packet colour.",
+      "safety_warning": "Always check dietary restrictions and allergens (gluten, milk, soya, mustard) beforehand."
+    },
+    "tags": ["food", "sensory", "low-cost", "house-party"]
+  },
+  {
+    "id": "tf-marshmallow-spaghetti",
+    "title": "The Pasta Cantilever",
+    "source": {
+      "type": "classic_party",
+      "origin": "Classic Engineering Challenge",
+      "wiki_slug": null
+    },
+    "objective": "Using 20 sticks of uncooked spaghetti, 1 metre of tape, and 1 metre of string, build the tallest freestanding tower that supports a single marshmallow on top. You have 8 minutes.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 3,
+      "group_size": {
+        "min": 2,
+        "max": 40,
+        "format": "teams"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 4,
+      "mess_level": 2,
+      "setting": ["indoor", "living_room", "hall"],
+      "requires_video": false
+    },
+    "props": [
+      { "item": "spaghetti", "qty": 1, "essential": true, "substitutes": ["drinking straws"] },
+      { "item": "marshmallows", "qty": 1, "essential": true, "substitutes": ["grape"] },
+      { "item": "duct tape", "qty": 1, "essential": true, "substitutes": ["masking tape"] },
+      { "item": "string", "qty": 1, "essential": true, "substitutes": ["yarn"] },
+      { "item": "stopwatch", "qty": 1, "essential": true, "substitutes": ["phone timer"] }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Highest vertical height of the marshmallow above the table after 10 seconds unsupported.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Count out 20 spaghetti sticks per team in advance. Remind teams the marshmallow must be intact on top at the end.",
+      "common_loopholes": "Taping the tower to the table edge or ceiling—specify it must stand freely on the tabletop.",
+      "safety_warning": "Check for gelatine/vegan dietary preferences if players eat leftover marshmallows."
+    },
+    "tags": ["engineering", "teams", "low-cost", "society-friendly"]
+  }
+]

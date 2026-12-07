@@ -1,0 +1,2007 @@
+[
+  {
+    "id": "tf-stop-motion-trailer",
+    "title": "15-Second Blockbuster",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 3, Episode 5",
+      "wiki_slug": "Make_a_film_trailer"
+    },
+    "objective": "Film a dramatic 15-second movie trailer on a smartphone starring a household kitchen utensil as the hero. You have 12 minutes to shoot and edit.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 24,
+        "format": "teams"
+      },
+      "duration_mins": 20,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": true
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Screen all trailers on a TV or laptop; host awards 1–5 points for cinema quality.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Have a casting cable, AirPlay, or shared group chat ready so you can play all clips back-to-back smoothly.",
+      "common_loopholes": "Going over 15 seconds—enforce a hard 20-second cut-off so screenings stay punchy.",
+      "safety_warning": "No stunts involving knives or open flames."
+    },
+    "tags": [
+      "video",
+      "creative",
+      "zero-cost",
+      "no-mess",
+      "teams"
+    ]
+  },
+  {
+    "id": "tf-alphabet-meal",
+    "title": "Alphabetical Banter",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Hold a 2-minute conversation in pairs where every sentence must begin with the next letter of the alphabet (A through Z). Reach the furthest letter without hesitation or repetition.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "pairs"
+      },
+      "duration_mins": 10,
+      "prep_time_mins": 0,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Pair that reaches the furthest letter (or completes A–Z fastest) wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Give each pair an absurd prompt (e.g. 'Returning a haunted toaster', 'Explaining gravity to a medieval knight').",
+      "common_loopholes": "Single-word sentences like 'Yes.' or 'Quite.'—require at least 4 words per sentence.",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "wordplay",
+      "zero-cost",
+      "no-mess",
+      "pairs",
+      "icebreaker"
+    ]
+  },
+  {
+    "id": "tf-draw-blindfolded-portrait",
+    "title": "Blindfolded Masterpiece",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 1, Episode 4",
+      "wiki_slug": "Paint_the_best_picture_of_a_horse_whilst_riding_a_horse"
+    },
+    "objective": "Put on a blindfold and draw the most accurate portrait of the host in 90 seconds. You may not lift your pen from the paper more than three times.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 40,
+        "format": "live_stage"
+      },
+      "duration_mins": 6,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "paper",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "notebook"
+        ]
+      },
+      {
+        "item": "pen",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "marker",
+          "pencil"
+        ]
+      },
+      {
+        "item": "blindfold",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "scarf",
+          "tea towel"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Host ranks portraits from most flattering/accurate to most horrifying.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Hand out paper and pens before blindfolds go on. Hold up all drawings in a gallery reveal at the end.",
+      "common_loopholes": "Players peeking down their nose under the blindfold—turn off or dim direct overhead light or check blindfold fit.",
+      "safety_warning": "Use washable pens if drawing on sofas or carpets."
+    },
+    "tags": [
+      "creative",
+      "zero-cost",
+      "no-mess",
+      "icebreaker",
+      "society-friendly"
+    ]
+  },
+  {
+    "id": "tf-camouflage-yourself",
+    "title": "Camouflage Yourself",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 4, Episode 3",
+      "wiki_slug": "Camouflage_yourself"
+    },
+    "objective": "Camouflage yourself against the room. You have 10 minutes to prepare, then 10 seconds to get into position before the judge enters. Most convincing camouflage wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 12,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      },
+      {
+        "item": "blankets",
+        "qty": null,
+        "essential": true,
+        "substitutes": [
+          "household clothes",
+          "cardboard"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Judge takes longest to spot you, or rates best camouflage out of 5.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Designate one room with varied textures or furniture. Keep the judge outside until the 10-minute timer ends.",
+      "common_loopholes": "Players may try turning off the lights or hiding completely behind a sofa. Clarify that you must be in line-of-sight from the doorway and lighting must remain unchanged.",
+      "safety_warning": "No climbing on unstable shelves or radiators."
+    },
+    "tags": [
+      "stealth",
+      "creative",
+      "zero-cost",
+      "no-mess"
+    ]
+  },
+  {
+    "id": "tf-coin-roll-wall",
+    "title": "Closest to the Wall",
+    "source": {
+      "type": "classic_party",
+      "origin": "Pub & Stage Classic",
+      "wiki_slug": null
+    },
+    "objective": "From 3 metres away, roll or slide a single coin so it comes to rest as close to the far wall as possible without touching the wall. Closest coin wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 40,
+        "format": "live_stage"
+      },
+      "duration_mins": 5,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "hall",
+        "living_room"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "coins",
+        "qty": 10,
+        "essential": true,
+        "substitutes": [
+          "bottle caps"
+        ]
+      },
+      {
+        "item": "tape measure",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "ruler"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Smallest gap between coin and skirting board without touching it wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Works best on wood, lino, or low-pile carpet. Put a small sticker or initial on each coin if everyone rolls at once.",
+      "common_loopholes": "Knocking an opponent's coin into the wall is legal and thrilling.",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "precision",
+      "tie-breaker",
+      "zero-cost",
+      "no-mess",
+      "live",
+      "society-friendly"
+    ]
+  },
+  {
+    "id": "tf-blink-last",
+    "title": "Don't Blink",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 7, Episode 6",
+      "wiki_slug": "Don%27t_blink"
+    },
+    "objective": "Do not blink. Your time starts when the host says go and stops the instant either eyelid closes. Longest unblinking stare wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 40,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 5,
+      "prep_time_mins": 0,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Longest continuous duration without blinking wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Pair players up to watch each other's eyes closely, or run it in heats if you have a large crowd.",
+      "common_loopholes": "Some players close their eyes before 'go' and keep them closed. Clarify eyes must remain open throughout.",
+      "safety_warning": "Remind players to stop immediately if their eyes hurt."
+    },
+    "tags": [
+      "tie-breaker",
+      "zero-cost",
+      "no-mess",
+      "endurance",
+      "live"
+    ]
+  },
+  {
+    "id": "tf-shoe-who",
+    "title": "Guess the Shoe",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 13, Episode 1",
+      "wiki_slug": "Find_the_shoe_that_Alex_is_thinking_of"
+    },
+    "objective": "Place every player's left shoe in a line. One player secretly chooses a shoe; the rest take turns asking yes-or-no questions to narrow it down. Fewest questions to identify the shoe wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 4,
+        "max": 20,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Fewest questions asked before correctly naming the secret shoe wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Works best with at least 6–10 shoes. If you have a small group, pull extra shoes from the hallway.",
+      "common_loopholes": "Binary search questions ('Is it in the left half?') are brutally effective—either celebrate the cleverness or ban positional questions!",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "logic",
+      "zero-cost",
+      "no-mess",
+      "zero-props",
+      "icebreaker"
+    ]
+  },
+  {
+    "id": "tf-paper-plane-distance",
+    "title": "One-Handed Aerodynamics",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Build and throw a paper aeroplane using only your non-dominant hand. You have 3 minutes to fold and one single throw. Furthest landing distance from the line wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 8,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "paper",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "scrap A4 paper"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      },
+      {
+        "item": "tape measure",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "footsteps"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Furthest straight-line distance from the throw line wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Mark a clear throwing line. Have players tuck their dominant hand behind their back or into a pocket during folding and throwing.",
+      "common_loopholes": "Crumpling the paper into a tight ball often flies further than a plane—decide beforehand whether it must have recognisable wings or if 'aeroplane' is open to interpretation!",
+      "safety_warning": "Clear the landing zone before throws."
+    },
+    "tags": [
+      "dexterity",
+      "zero-cost",
+      "no-mess",
+      "tie-breaker",
+      "live"
+    ]
+  },
+  {
+    "id": "tf-morse-hum",
+    "title": "Silent Cinema Pitch",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Act out a famous film plot in exactly 30 seconds using zero spoken words and only three household objects as props. Most recognisable and dramatic performance wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 3,
+        "max": 30,
+        "format": "teams"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      },
+      {
+        "item": "paper",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "phone notes"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Host scores 1–5 for clarity, comedy, and creative prop usage.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Write film titles on slips of paper (e.g. Titanic, Jurassic Park, The Matrix, Shrek, Ratatouille) and let each team draw one secretly.",
+      "common_loopholes": "Mouthing words silently—ban lip-reading cues; sound effects without words are fine.",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "performance",
+      "creative",
+      "zero-cost",
+      "no-mess",
+      "teams"
+    ]
+  },
+  {
+    "id": "tf-high-five-blind",
+    "title": "The Blindfolded High-Five",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Stand 3 metres apart wearing blindfolds. Spin around twice, then walk forward and execute a clean high-five on the first try. No talking allowed once the blindfolds are on.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 24,
+        "format": "pairs"
+      },
+      "duration_mins": 10,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "blindfold",
+        "qty": 2,
+        "essential": true,
+        "substitutes": [
+          "scarf",
+          "tea towel"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Fastest clean palm-to-palm high-five without touching any other body part first.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Clear coffee tables and chairs from the path. Have the host act as spotter.",
+      "common_loopholes": "Stomping loudly or clapping to echolocate—decide if non-verbal audio cues are allowed (they are usually hilarious!).",
+      "safety_warning": "Keep the walking lane completely clear of trip hazards."
+    },
+    "tags": [
+      "physical",
+      "zero-cost",
+      "no-mess",
+      "pairs",
+      "hilarious"
+    ]
+  },
+  {
+    "id": "tf-water-transfer-spoon",
+    "title": "The Leaky Bucket Relay",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 3, Episode 2",
+      "wiki_slug": "Move_the_water_from_bucket_A_to_bucket_B"
+    },
+    "objective": "Transfer as much water as possible from the full bowl to the empty mug 2 metres away in 90 seconds using only a single teaspoon and a piece of paper.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 16,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 2,
+      "mess_level": 3,
+      "setting": [
+        "indoor",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "water",
+        "qty": 1,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "mug",
+        "qty": 2,
+        "essential": true,
+        "substitutes": [
+          "bowl",
+          "plastic cup"
+        ]
+      },
+      {
+        "item": "paper",
+        "qty": 1,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Highest water level (or heaviest cup) after 90 seconds wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Place towels under both containers if indoors. Use a kitchen scale to weigh each player's mug for instant objective scoring.",
+      "common_loopholes": "Moving the empty mug next to the full bowl! Unless the task explicitly forbids moving the containers, reward the lateral thinking.",
+      "safety_warning": "Wipe wet floors immediately to avoid slips."
+    },
+    "tags": [
+      "lateral-thinking",
+      "water",
+      "classic",
+      "zero-cost"
+    ]
+  },
+  {
+    "id": "tf-society-paper-chain",
+    "title": "The Longest Single-Sheet Chain",
+    "source": {
+      "type": "community_original",
+      "origin": "Society Social Classic",
+      "wiki_slug": null
+    },
+    "objective": "Turn a single sheet of A4 paper into the longest continuous paper chain in 5 minutes using only your hands and 30cm of tape (no scissors). Longest unbroken chain wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 4,
+        "max": 50,
+        "format": "live_stage"
+      },
+      "duration_mins": 8,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "hall",
+        "living_room"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "paper",
+        "qty": 20,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "sellotape",
+          "masking tape"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Longest chain held taut between two people without snapping wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Hand each team or player 1 sheet of A4 and a strip of tape. Measure by lining everyone up along the same wall.",
+      "common_loopholes": "Tearing a spiral strip instead of linked rings—if the prompt says 'paper chain', decide whether it needs actual interlocking links!",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "society-friendly",
+      "live",
+      "zero-cost",
+      "no-mess",
+      "craft"
+    ]
+  },
+  {
+    "id": "tf-exact-minute",
+    "title": "The Silent Sixty",
+    "source": {
+      "type": "classic_party",
+      "origin": "Classic Party Adaptation",
+      "wiki_slug": null
+    },
+    "objective": "Put your head down with eyes closed. Stand up and raise both hands when you believe exactly 60 seconds have elapsed. Closest to 60.0 seconds without checking a clock wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 50,
+        "format": "live_stage"
+      },
+      "duration_mins": 3,
+      "prep_time_mins": 0,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Smallest absolute difference from 60.00 seconds wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Have all watches and phones placed face-down. The host calls out the exact second as each player stands.",
+      "common_loopholes": "Players humming a 60 BPM song out loud can sabotage others—enforce total silence.",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "tie-breaker",
+      "zero-cost",
+      "no-mess",
+      "live",
+      "society-friendly"
+    ]
+  },
+  {
+    "id": "tf-one-word-story",
+    "title": "The Synchronised Pitch",
+    "source": {
+      "type": "community_original",
+      "origin": "Society Live Finale",
+      "wiki_slug": null
+    },
+    "objective": "In pairs, pitch a fictional startup to the room for 60 seconds by alternating one word at a time. Most coherent and investable pitch wins.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 4,
+        "max": 50,
+        "format": "pairs"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 0,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Audience applause or host's 1–5 rating for coherence and comedy.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Assign each pair a ridiculous startup name right before they step up (e.g. 'Uber for Pigeons', 'AI-Powered Toast', 'Blockchain Socks').",
+      "common_loopholes": "Pausing for 10 seconds to think—enforce a 2-second hesitation buzzer!",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "wordplay",
+      "pairs",
+      "zero-cost",
+      "no-mess",
+      "society-friendly",
+      "live"
+    ]
+  },
+  {
+    "id": "tf-balance-broom",
+    "title": "Tower of Household Junk",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 2, Episode 2",
+      "wiki_slug": "Build_the_tallest_tower"
+    },
+    "objective": "Using only items currently within this room, build the tallest freestanding tower in 5 minutes. It must stand unsupported for 10 full seconds after time is called.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 2,
+        "max": 20,
+        "format": "teams"
+      },
+      "duration_mins": 10,
+      "prep_time_mins": 0,
+      "mess_level": 2,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      },
+      {
+        "item": "tape measure",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "ruler",
+          "string"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Tallest vertical height from floor to highest point after 10 seconds unsupported.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Set clear off-limits items (fragile glassware, laptops, TVs). Works brilliantly in teams of 3–4.",
+      "common_loopholes": "Leaning the tower against a wall or wedging it against the ceiling—specify strictly freestanding with 30cm clearance from walls.",
+      "safety_warning": "No standing on chairs or stacking heavy objects above head height."
+    },
+    "tags": [
+      "engineering",
+      "zero-cost",
+      "teams",
+      "physical"
+    ]
+  },
+  {
+    "id": "tf-impress-mayor",
+    "title": "Write & Perform the Society Anthem",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 5, Episode 8",
+      "wiki_slug": "Write_and_perform_a_song_for_a_stranger"
+    },
+    "objective": "Write and perform a 30-second anthem celebrating tonight's host, incorporating at least three random words drawn from a hat. You have 10 minutes to rehearse.",
+    "constraints": {
+      "budget_tier": "free",
+      "estimated_cost_gbp": 0,
+      "group_size": {
+        "min": 3,
+        "max": 40,
+        "format": "teams"
+      },
+      "duration_mins": 20,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "paper",
+        "qty": 5,
+        "essential": true,
+        "substitutes": [
+          "phone notes"
+        ]
+      },
+      {
+        "item": "pen",
+        "qty": 2,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Host ranks performances on catchiness, choreography, and shameless flattery.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Prepare a bowl of bizarre nouns/adjectives (e.g. 'turnip', 'bureaucracy', 'velvet', 'luminous', 'pigeon', 'tax-deductible').",
+      "common_loopholes": "Rapping over an existing instrumental track on a phone is completely allowed and usually makes it twice as funny.",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "music",
+      "performance",
+      "zero-cost",
+      "no-mess",
+      "teams",
+      "society-friendly"
+    ]
+  },
+  {
+    "id": "tf-potato-golf",
+    "title": "Don't Step on the Red Mat",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 2, Episode 1",
+      "wiki_slug": "Get_this_potato_into_the_golf_hole"
+    },
+    "objective": "Get the potato (or fruit) into the target bowl without touching the taped-off exclusion zone around it. You have 5 minutes. Fastest successful throw or contraption wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 20,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 3,
+      "mess_level": 2,
+      "setting": [
+        "indoor",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "fruit",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "potato",
+          "tennis ball"
+        ]
+      },
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "masking tape",
+          "string"
+        ]
+      },
+      {
+        "item": "mug",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "bowl",
+          "bucket"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Fastest time to land and keep the potato in the bowl without a single toe crossing the exclusion line.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Tape a 2-metre square on the floor with the bowl in the centre. Watch players' feet like a hawk for dramatic disqualifications!",
+      "common_loopholes": "Reaching over the line with a broom or pulling the bowl closer—only disqualify if part of their body touches the floor inside the zone.",
+      "safety_warning": "Use a soft bowl or bucket so flying potatoes don't shatter anything."
+    },
+    "tags": [
+      "precision",
+      "classic",
+      "low-cost",
+      "dramatic"
+    ]
+  },
+  {
+    "id": "tf-banana-measurement",
+    "title": "Measure the Room in Fruit",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 2, Episode 4",
+      "wiki_slug": "Work_out_the_distance_between_two_points"
+    },
+    "objective": "Determine the exact diagonal length of this room in bananas without using any measuring tape, ruler, or phone. Closest estimate to the true banana-length wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "teams"
+      },
+      "duration_mins": 8,
+      "prep_time_mins": 2,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "fruit",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "banana",
+          "apple"
+        ]
+      },
+      {
+        "item": "paper",
+        "qty": 1,
+        "essential": false,
+        "substitutes": []
+      },
+      {
+        "item": "pen",
+        "qty": 1,
+        "essential": false,
+        "substitutes": []
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Closest submitted number (to 1 decimal place) to the host's pre-measured diagonal divided by the reference banana wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Measure the room's diagonal and the reference banana's length beforehand so you know the exact answer immediately.",
+      "common_loopholes": "Letting teams physically hold the banana to measure their own shoe length is brilliant—allow them to inspect the banana from the table, or hand each team a piece of string!",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "logic",
+      "low-cost",
+      "no-mess",
+      "teams",
+      "society-friendly"
+    ]
+  },
+  {
+    "id": "tf-balloon-keepy-uppy",
+    "title": "No-Hands Keepy-Uppy",
+    "source": {
+      "type": "classic_party",
+      "origin": "House Party Classic",
+      "wiki_slug": null
+    },
+    "objective": "Keep your inflated balloon off the floor for as long as possible without using your hands, arms, or feet. Last balloon airborne wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "live_stage"
+      },
+      "duration_mins": 6,
+      "prep_time_mins": 3,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "balloons",
+        "qty": 10,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Last player whose balloon has not touched the floor (or popped) wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Inflate balloons in advance. Players must clasp their hands behind their backs.",
+      "common_loopholes": "Blowing upward from underneath with your breath is completely legal and looks absurd.",
+      "safety_warning": "Check for latex allergies before running balloon tasks."
+    },
+    "tags": [
+      "physical",
+      "low-cost",
+      "no-mess",
+      "live",
+      "tie-breaker"
+    ]
+  },
+  {
+    "id": "tf-teabag-mug-throw",
+    "title": "The Distant Brew",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 1, Episode 6",
+      "wiki_slug": "Get_a_teabag_into_a_mug_from_the_furthest_distance"
+    },
+    "objective": "Throw a teabag into a mug from the furthest possible distance. You have 5 minutes and unlimited attempts, and you may wet the teabag if you wish.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 16,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 2,
+      "mess_level": 2,
+      "setting": [
+        "indoor",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "teabags",
+        "qty": 10,
+        "essential": true,
+        "substitutes": [
+          "wrapped sweets"
+        ]
+      },
+      {
+        "item": "mug",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "plastic cup",
+          "bowl"
+        ]
+      },
+      {
+        "item": "water",
+        "qty": 1,
+        "essential": false,
+        "substitutes": []
+      },
+      {
+        "item": "tape measure",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "string"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Furthest successful shot where the teabag stays inside the mug wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Use a sturdy mug (not fragile china) and place it on a tray or towel if players are wetting teabags.",
+      "common_loopholes": "Wetting the teabag makes it heavier and far easier to throw accurately—this is a classic intended discovery!",
+      "safety_warning": "Keep wet teabags away from light-coloured carpets."
+    },
+    "tags": [
+      "precision",
+      "classic",
+      "tie-breaker",
+      "low-cost"
+    ]
+  },
+  {
+    "id": "tf-balloon-pop-sit",
+    "title": "The Silent Balloon Pop",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Pop an inflated balloon while making the quietest possible noise, measured by a phone decibel meter 1 metre away. Lowest peak decibel reading wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 20,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 10,
+      "prep_time_mins": 3,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "balloons",
+        "qty": 10,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "sellotape"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Lowest peak dB recorded when the balloon is fully deflated/burst wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Use any free decibel meter app on a phone placed 1m away. Players have 60 seconds to prepare.",
+      "common_loopholes": "Putting a piece of tape on the balloon and poking through the tape, or muffling it under a pile of coats/pillows, are both genius strategies!",
+      "safety_warning": "No sharp knives; use a blunt pencil or safety pin if needed, and check for latex allergies."
+    },
+    "tags": [
+      "lateral-thinking",
+      "low-cost",
+      "no-mess",
+      "science"
+    ]
+  },
+  {
+    "id": "tf-card-house-sprint",
+    "title": "Two-Minute House of Cards",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Build the tallest freestanding structure using a single deck of playing cards in 2 minutes. You may not bend, tear, or tape the cards.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 2,
+      "group_size": {
+        "min": 2,
+        "max": 12,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 5,
+      "prep_time_mins": 1,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "playing cards",
+        "qty": 2,
+        "essential": true,
+        "substitutes": [
+          "index cards"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Tallest standing structure 5 seconds after hands-off wins.",
+      "tie_breaker_suitable": true
+    },
+    "host_notes": {
+      "setup_instructions": "Play on a solid table away from open windows or heavy footsteps.",
+      "common_loopholes": "Using the cardboard card box as a base! Clarify whether the box is allowed.",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "dexterity",
+      "low-cost",
+      "no-mess",
+      "tie-breaker"
+    ]
+  },
+  {
+    "id": "tf-egg-drop-kitchen",
+    "title": "Save the Egg (No Parachute)",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 5, Episode 1",
+      "wiki_slug": "Throw_an_egg_as_high_as_possible_without_breaking_it"
+    },
+    "objective": "Protect a raw egg so it survives a drop from standing height using only 5 sheets of paper and 1 metre of duct tape. You have 6 minutes to build.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 3,
+      "group_size": {
+        "min": 2,
+        "max": 24,
+        "format": "teams"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 3,
+      "mess_level": 3,
+      "setting": [
+        "indoor",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "eggs",
+        "qty": 6,
+        "essential": true,
+        "substitutes": [
+          "water balloon"
+        ]
+      },
+      {
+        "item": "paper",
+        "qty": 20,
+        "essential": true,
+        "substitutes": [
+          "newspaper"
+        ]
+      },
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "masking tape"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "pass_fail",
+      "win_condition": "Surviving eggs advance to a higher drop; lightest surviving contraption wins ties.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Lay down a bin bag or newspaper on the drop zone if playing indoors. Pre-measure 1m strips of tape for each team.",
+      "common_loopholes": "Hard-boiling the egg if they have access to a kettle! Keep eggs in the host's custody until the timer starts.",
+      "safety_warning": "Wash hands after handling raw eggs; wipe any spills immediately."
+    },
+    "tags": [
+      "engineering",
+      "eggs",
+      "teams",
+      "classic"
+    ]
+  },
+  {
+    "id": "tf-marshmallow-spaghetti",
+    "title": "The Pasta Cantilever",
+    "source": {
+      "type": "classic_party",
+      "origin": "Classic Engineering Challenge",
+      "wiki_slug": null
+    },
+    "objective": "Using 20 sticks of uncooked spaghetti, 1 metre of tape, and 1 metre of string, build the tallest freestanding tower that supports a single marshmallow on top. You have 8 minutes.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 3,
+      "group_size": {
+        "min": 2,
+        "max": 40,
+        "format": "teams"
+      },
+      "duration_mins": 12,
+      "prep_time_mins": 4,
+      "mess_level": 2,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "spaghetti",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "drinking straws"
+        ]
+      },
+      {
+        "item": "marshmallows",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "grape"
+        ]
+      },
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "masking tape"
+        ]
+      },
+      {
+        "item": "string",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "yarn"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Highest vertical height of the marshmallow above the table after 10 seconds unsupported.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Count out 20 spaghetti sticks per team in advance. Remind teams the marshmallow must be intact on top at the end.",
+      "common_loopholes": "Taping the tower to the table edge or ceiling—specify it must stand freely on the tabletop.",
+      "safety_warning": "Check for gelatine/vegan dietary preferences if players eat leftover marshmallows."
+    },
+    "tags": [
+      "engineering",
+      "teams",
+      "low-cost",
+      "society-friendly"
+    ]
+  },
+  {
+    "id": "tf-duct-tape-wallet",
+    "title": "Haute Couture Hat",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Design and construct the most impressive wearable hat using only newspaper and duct tape in 7 minutes. Model it on a 5-second catwalk for the judge.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 4,
+      "group_size": {
+        "min": 2,
+        "max": 30,
+        "format": "teams"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 2,
+      "mess_level": 2,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "paper",
+        "qty": 15,
+        "essential": true,
+        "substitutes": [
+          "newspaper",
+          "foil"
+        ]
+      },
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "masking tape"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Judge awards 1–5 points for structural ambition, style, and catwalk commitment.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Play dramatic runway music during the final parade. Pairs or teams of 3 work best so one person models while others sculpt.",
+      "common_loopholes": "Taping the hat directly to the model's hair—strictly warn against it!",
+      "safety_warning": "Keep tape off hair and skin."
+    },
+    "tags": [
+      "creative",
+      "low-cost",
+      "teams",
+      "society-friendly",
+      "performance"
+    ]
+  },
+  {
+    "id": "tf-blind-taste-test",
+    "title": "Mystery Crisps Sommelier",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 4, Episode 6",
+      "wiki_slug": "Identify_the_contents_of_these_bags"
+    },
+    "objective": "While blindfolded, taste 5 numbered flavours of crisps (or sweets) and write down the exact flavour of each. Most correct flavours wins.",
+    "constraints": {
+      "budget_tier": "low",
+      "estimated_cost_gbp": 5,
+      "group_size": {
+        "min": 2,
+        "max": 20,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 10,
+      "prep_time_mins": 5,
+      "mess_level": 2,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "blindfold",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "scarf"
+        ]
+      },
+      {
+        "item": "paper",
+        "qty": 5,
+        "essential": true,
+        "substitutes": [
+          "napkins"
+        ]
+      },
+      {
+        "item": "pen",
+        "qty": 1,
+        "essential": true,
+        "substitutes": []
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Highest number of correctly identified flavours out of 5 wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Buy a multipack of 5–6 distinct crisp flavours and portion them onto numbered napkins out of sight. Keep a master key!",
+      "common_loopholes": "Smelling the crisps is totally fair game—it's harder than it looks without seeing the packet colour.",
+      "safety_warning": "Always check dietary restrictions and allergens (gluten, milk, soya, mustard) beforehand."
+    },
+    "tags": [
+      "food",
+      "sensory",
+      "low-cost",
+      "house-party"
+    ]
+  },
+  {
+    "id": "tf-mystery-parcel-unwrap",
+    "title": "Oven-Glove Parcel Sprint",
+    "source": {
+      "type": "classic_party",
+      "origin": "Classic Party Game",
+      "wiki_slug": null
+    },
+    "objective": "Wearing bulky oven gloves, unwrap a tape-sealed mystery box and assemble the 12-piece puzzle (or build a 5-tier cup pyramid) inside. Fastest completion wins.",
+    "constraints": {
+      "budget_tier": "medium",
+      "estimated_cost_gbp": 6,
+      "group_size": {
+        "min": 2,
+        "max": 16,
+        "format": "solo_sequential"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 5,
+      "mess_level": 1,
+      "setting": [
+        "indoor",
+        "living_room",
+        "hall"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "duct tape",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "masking tape"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      },
+      {
+        "item": "paper",
+        "qty": 5,
+        "essential": true,
+        "substitutes": [
+          "cardboard box"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Fastest time from 'go' to completed inner challenge while wearing gloves throughout.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Wrap a small box or wrapped sweet bar in 3 layers of newspaper and tape per player, or reset the cup pyramid between turns.",
+      "common_loopholes": "Using teeth to tear tape—decide beforehand if teeth are allowed!",
+      "safety_warning": "None."
+    },
+    "tags": [
+      "dexterity",
+      "hilarious",
+      "no-mess",
+      "medium-cost"
+    ]
+  },
+  {
+    "id": "tf-watermelon-smash",
+    "title": "Eat the Fruit Without Hands",
+    "source": {
+      "type": "show_inspired",
+      "origin": "UK Series 1, Episode 1",
+      "wiki_slug": "Eat_as_much_watermelon_as_possible"
+    },
+    "objective": "Eat as much of your melon slice (or apple) as possible in 60 seconds without touching it with your hands. Highest percentage consumed wins.",
+    "constraints": {
+      "budget_tier": "medium",
+      "estimated_cost_gbp": 8,
+      "group_size": {
+        "min": 2,
+        "max": 12,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 8,
+      "prep_time_mins": 5,
+      "mess_level": 4,
+      "setting": [
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "fruit",
+        "qty": 6,
+        "essential": true,
+        "substitutes": [
+          "watermelon",
+          "apples"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      },
+      {
+        "item": "kitchen roll",
+        "qty": 1,
+        "essential": false,
+        "substitutes": [
+          "towels"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_measurement",
+      "win_condition": "Lightest remaining rind/core after 60 seconds wins.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Run this outdoors on grass or over a wipeable table. Pre-weigh equal portions for fair scoring.",
+      "common_loopholes": "Using cutlery if not banned—explicitly forbid utensils if you want maximum chaos.",
+      "safety_warning": "Remind players not to rush to the point of choking; cut manageable slices."
+    },
+    "tags": [
+      "messy",
+      "outdoor",
+      "food",
+      "classic"
+    ]
+  },
+  {
+    "id": "tf-paint-with-body",
+    "title": "The Foot-Painted Self-Portrait",
+    "source": {
+      "type": "community_original",
+      "origin": "TaskForge Original",
+      "wiki_slug": null
+    },
+    "objective": "Create a self-portrait on A3 paper using only washable paint and your feet (or holding a brush between your toes). You have 5 minutes.",
+    "constraints": {
+      "budget_tier": "medium",
+      "estimated_cost_gbp": 10,
+      "group_size": {
+        "min": 2,
+        "max": 10,
+        "format": "solo_simultaneous"
+      },
+      "duration_mins": 15,
+      "prep_time_mins": 5,
+      "mess_level": 5,
+      "setting": [
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "paper",
+        "qty": 10,
+        "essential": true,
+        "substitutes": [
+          "cardboard"
+        ]
+      },
+      {
+        "item": "water",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "wet wipes"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "subjective",
+      "win_condition": "Judge awards 1–5 points for artistic merit and unmistakable likeness.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Set up a tarpaulin and a bucket of warm soapy water + towels for immediate foot washing afterwards.",
+      "common_loopholes": "None needed—this one is pure joyful chaos.",
+      "safety_warning": "Use strictly non-toxic washable poster paint and ensure players sit on chairs so they don't slip."
+    },
+    "tags": [
+      "messy",
+      "outdoor",
+      "creative",
+      "medium-cost"
+    ]
+  },
+  {
+    "id": "tf-egg-tower-high-stakes",
+    "title": "The Grand Cardboard Chariot",
+    "source": {
+      "type": "community_original",
+      "origin": "Society Big Budget Event",
+      "wiki_slug": null
+    },
+    "objective": "Using cardboard boxes, duct tape, and string, build a chariot capable of carrying one teammate across a 10-metre course (or sliding safely on a smooth hall floor). Fastest intact finish wins.",
+    "constraints": {
+      "budget_tier": "high",
+      "estimated_cost_gbp": 25,
+      "group_size": {
+        "min": 6,
+        "max": 40,
+        "format": "teams"
+      },
+      "duration_mins": 30,
+      "prep_time_mins": 10,
+      "mess_level": 3,
+      "setting": [
+        "indoor",
+        "hall",
+        "outdoor"
+      ],
+      "requires_video": false
+    },
+    "props": [
+      {
+        "item": "cardboard",
+        "qty": 10,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "duct tape",
+        "qty": 4,
+        "essential": true,
+        "substitutes": []
+      },
+      {
+        "item": "string",
+        "qty": 2,
+        "essential": true,
+        "substitutes": [
+          "rope"
+        ]
+      },
+      {
+        "item": "stopwatch",
+        "qty": 1,
+        "essential": true,
+        "substitutes": [
+          "phone timer"
+        ]
+      }
+    ],
+    "judging": {
+      "scoring_type": "objective_time",
+      "win_condition": "Fastest team to cross the 10m finish line with the rider still inside the chariot.",
+      "tie_breaker_suitable": false
+    },
+    "host_notes": {
+      "setup_instructions": "Ideal for a large student union hall or outdoor lawn. Collect free moving boxes from local shops to cut the budget.",
+      "common_loopholes": "Building a 'chariot' that is just a cardboard belt worn around the waist while running—specify the rider's feet may not touch the floor!",
+      "safety_warning": "Keep the course straight, clear of obstacles, and ban collisions between lanes."
+    },
+    "tags": [
+      "engineering",
+      "teams",
+      "physical",
+      "society-friendly",
+      "finale"
+    ]
+  }
+]
