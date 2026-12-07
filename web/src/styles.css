@@ -396,7 +396,7 @@ a:hover {
 }
 
 .workspace-grid.sidebar-collapsed {
-  grid-template-columns: 0 1fr;
+  grid-template-columns: 1fr;
 }
 
 /* Sidebar */
