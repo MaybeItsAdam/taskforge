@@ -177,7 +177,9 @@ def main() -> int:
 
     tasks.sort(key=lambda t: (t["constraints"]["estimated_cost_gbp"], t["title"].lower()))
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUT_PATH.write_text(json.dumps(tasks, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    OUT_PATH.write_text(
+        json.dumps(tasks, separators=(",", ":"), ensure_ascii=False), encoding="utf-8"
+    )
     print(f"Validated and compiled {len(tasks)} tasks -> {OUT_PATH.relative_to(ROOT)}")
     return 0
 

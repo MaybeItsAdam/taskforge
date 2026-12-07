@@ -222,6 +222,7 @@ export const App: React.FC = () => {
         >
           <FilterSidebar
             allTasks={tasks}
+            fuse={fuse}
             filters={filters}
             onChange={setFilters}
           />

@@ -73,6 +73,7 @@ export interface FilterState {
   zeroMess: boolean;
   noVideo: boolean;
   tieBreakerOnly: boolean;
+  excludePrize: boolean;
 }
 
 export interface EvaluatedTask {

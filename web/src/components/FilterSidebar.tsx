@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import type Fuse from 'fuse.js';
 import { Minus, Plus, RotateCcw, X } from 'lucide-react';
 import {
   COMMON_PROPS,
@@ -13,6 +14,7 @@ import { DEFAULT_FILTERS, filterTasks } from '../utils/filterEngine';
 
 interface FilterSidebarProps {
   allTasks: TaskRecord[];
+  fuse: Fuse<TaskRecord>;
   filters: FilterState;
   onChange: (next: FilterState) => void;
 }
@@ -34,19 +36,34 @@ const FORMAT_LIST: GroupFormat[] = [
 
 export const FilterSidebar: React.FC<FilterSidebarProps> = ({
   allTasks,
+  fuse,
   filters,
   onChange,
 }) => {
   const [propInput, setPropInput] = useState('');
 
+  // Pre-filter by text query once so live facet counts stay instant across 2,400+ tasks
+  const queryPool = useMemo(() => {
+    if (!filters.query.trim()) return allTasks;
+    return fuse.search(filters.query.trim()).map((r) => r.item);
+  }, [allTasks, fuse, filters.query]);
+
+  const baseFiltersNoQuery = useMemo(
+    () => ({ ...filters, query: '' }),
+    [filters]
+  );
+
   // Compute live facet counts relative to other active filters
   const budgetCounts = useMemo(() => {
     const counts: Record<BudgetFilter, number> = { '0': 0, '5': 0, '20': 0, any: 0 };
     for (const opt of BUDGET_OPTIONS) {
-      counts[opt.value] = filterTasks(allTasks, { ...filters, budget: opt.value }).length;
+      counts[opt.value] = filterTasks(queryPool, {
+        ...baseFiltersNoQuery,
+        budget: opt.value,
+      }).length;
     }
     return counts;
-  }, [allTasks, filters]);
+  }, [queryPool, baseFiltersNoQuery]);
 
   const formatCounts = useMemo(() => {
     const counts: Record<GroupFormat, number> = {
@@ -57,19 +74,30 @@ export const FilterSidebar: React.FC<FilterSidebarProps> = ({
       live_stage: 0,
     };
     for (const fmt of FORMAT_LIST) {
-      counts[fmt] = filterTasks(allTasks, { ...filters, formats: [fmt] }).length;
+      counts[fmt] = filterTasks(queryPool, {
+        ...baseFiltersNoQuery,
+        formats: [fmt],
+      }).length;
     }
     return counts;
-  }, [allTasks, filters]);
+  }, [queryPool, baseFiltersNoQuery]);
 
   const toggleCounts = useMemo(
     () => ({
-      indoorOnly: filterTasks(allTasks, { ...filters, indoorOnly: true }).length,
-      zeroMess: filterTasks(allTasks, { ...filters, zeroMess: true }).length,
-      noVideo: filterTasks(allTasks, { ...filters, noVideo: true }).length,
-      tieBreakerOnly: filterTasks(allTasks, { ...filters, tieBreakerOnly: true }).length,
+      indoorOnly: filterTasks(queryPool, { ...baseFiltersNoQuery, indoorOnly: true })
+        .length,
+      zeroMess: filterTasks(queryPool, { ...baseFiltersNoQuery, zeroMess: true }).length,
+      noVideo: filterTasks(queryPool, { ...baseFiltersNoQuery, noVideo: true }).length,
+      tieBreakerOnly: filterTasks(queryPool, {
+        ...baseFiltersNoQuery,
+        tieBreakerOnly: true,
+      }).length,
+      excludePrize: filterTasks(queryPool, {
+        ...baseFiltersNoQuery,
+        excludePrize: true,
+      }).length,
     }),
-    [allTasks, filters]
+    [queryPool, baseFiltersNoQuery]
   );
 
   const toggleFormat = (fmt: GroupFormat) => {
@@ -122,7 +150,8 @@ export const FilterSidebar: React.FC<FilterSidebarProps> = ({
     filters.indoorOnly ||
     filters.zeroMess ||
     filters.noVideo ||
-    filters.tieBreakerOnly;
+    filters.tieBreakerOnly ||
+    filters.excludePrize;
 
   return (
     <aside className="filter-sidebar no-print" aria-label="Task constraints">
@@ -373,6 +402,19 @@ export const FilterSidebar: React.FC<FilterSidebarProps> = ({
               <span>Good Tie-Breaker</span>
             </span>
             <span className="count-tag">{toggleCounts.tieBreakerOnly}</span>
+          </label>
+          <label className="check-item">
+            <span className="check-item-left">
+              <input
+                type="checkbox"
+                checked={filters.excludePrize}
+                onChange={(e) =>
+                  onChange({ ...filters, excludePrize: e.target.checked })
+                }
+              />
+              <span>Exclude Prize Tasks</span>
+            </span>
+            <span className="count-tag">{toggleCounts.excludePrize}</span>
           </label>
         </div>
       </div>

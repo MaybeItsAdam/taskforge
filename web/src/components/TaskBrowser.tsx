@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Check,
   Clock,
@@ -45,6 +45,16 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
   onToggleBriefcase,
   onSelectTask,
 }) => {
+  const PAGE_SIZE = 48;
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [filters, viewMode]);
+
+  const visibleResults = results.slice(0, visibleCount);
+  const remaining = Math.max(0, results.length - visibleResults.length);
+
   return (
     <main className="browser-main no-print">
       <div className="toolbar">
@@ -113,7 +123,7 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
         </div>
       ) : viewMode === 'grid' ? (
         <div className="task-grid">
-          {results.map(({ task, missingEssentialProps }) => {
+          {visibleResults.map(({ task, missingEssentialProps }) => {
             const inBriefcase = briefcaseIds.includes(task.id);
             const propNames = task.props.map((p) => p.item);
 
@@ -212,7 +222,7 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
               </tr>
             </thead>
             <tbody>
-              {results.map(({ task, missingEssentialProps }) => {
+              {visibleResults.map(({ task, missingEssentialProps }) => {
                 const inBriefcase = briefcaseIds.includes(task.id);
                 return (
                   <tr key={task.id}>
@@ -286,6 +296,18 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
               })}
             </tbody>
           </table>
+        </div>
+      )}
+
+      {remaining > 0 && (
+        <div style={{ textAlign: 'center', marginTop: 22 }}>
+          <button
+            type="button"
+            className="btn btn-ink"
+            onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+          >
+            Load {Math.min(PAGE_SIZE, remaining)} more ({remaining} remaining)
+          </button>
         </div>
       )}
     </main>

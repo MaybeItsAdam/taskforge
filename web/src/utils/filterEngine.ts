@@ -21,6 +21,7 @@ export const DEFAULT_FILTERS: FilterState = {
   zeroMess: false,
   noVideo: false,
   tieBreakerOnly: false,
+  excludePrize: false,
 };
 
 function normalizeToken(s: string): string {
@@ -133,6 +134,10 @@ export function filterTasks(
       continue;
     }
 
+    if (filters.excludePrize && task.tags.includes('prize')) {
+      continue;
+    }
+
     const { missingEssentialProps, matchedEssentialProps } = evaluateTaskProps(
       task,
       filters.inventory
@@ -211,6 +216,7 @@ export function parseFiltersFromURL(search: string): FilterState {
     zeroMess: params.get('nomess') === '1',
     noVideo: params.get('novideo') === '1',
     tieBreakerOnly: params.get('tiebreaker') === '1',
+    excludePrize: params.get('noprize') === '1',
   };
 }
 
@@ -228,6 +234,7 @@ export function serializeFiltersToURL(filters: FilterState): string {
   if (filters.zeroMess) params.set('nomess', '1');
   if (filters.noVideo) params.set('novideo', '1');
   if (filters.tieBreakerOnly) params.set('tiebreaker', '1');
+  if (filters.excludePrize) params.set('noprize', '1');
 
   const qs = params.toString();
   return qs ? `?${qs}` : '';
