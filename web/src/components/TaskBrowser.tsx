@@ -1,13 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import {
   Check,
-  Clock,
   LayoutGrid,
   List,
   PanelLeft,
   Plus,
   Search,
-  Users,
 } from 'lucide-react';
 import {
   BUDGET_LABELS,
@@ -74,7 +72,7 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
             <input
               type="search"
               className="text-input"
-              placeholder="Search tasks, props, tags (e.g. egg, blindfold, stealth)..."
+              placeholder="Search tasks, props, or shows..."
               value={filters.query}
               onChange={(e) =>
                 onFiltersChange({ ...filters, query: e.target.value })
@@ -85,22 +83,24 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
 
         <div className="toolbar-right">
           <span className="result-summary">
-            {results.length} / {totalCount} tasks
+            {results.length.toLocaleString()} of {totalCount.toLocaleString()}
           </span>
           <div className="view-switcher" role="group" aria-label="View mode">
             <button
               type="button"
               className={viewMode === 'grid' ? 'active' : ''}
               onClick={() => onViewModeChange('grid')}
+              aria-label="Grid view"
             >
-              <LayoutGrid size={13} /> Grid
+              <LayoutGrid size={13} />
             </button>
             <button
               type="button"
               className={viewMode === 'table' ? 'active' : ''}
               onClick={() => onViewModeChange('table')}
+              aria-label="Table view"
             >
-              <List size={13} /> Table
+              <List size={13} />
             </button>
           </div>
         </div>
@@ -125,84 +125,80 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
         <div className="task-grid">
           {visibleResults.map(({ task, missingEssentialProps }) => {
             const inBriefcase = briefcaseIds.includes(task.id);
-            const propNames = task.props.map((p) => p.item);
+            const isPrize = task.tags.includes('prize');
 
             return (
-              <article key={task.id} className="task-card">
+              <article
+                key={task.id}
+                className="task-card"
+                onClick={() => onSelectTask(task)}
+              >
                 <div className="task-card-top">
-                  <div>
-                    <h3
-                      className="task-card-title"
-                      onClick={() => onSelectTask(task)}
-                    >
-                      {task.title}
-                    </h3>
+                  <div style={{ minWidth: 0 }}>
+                    <h3 className="task-card-title">{task.title}</h3>
                     <div className="task-origin">{task.source.origin}</div>
                   </div>
                   <button
                     type="button"
-                    className={`btn btn-sm ${inBriefcase ? 'btn-primary' : ''}`}
-                    onClick={() => onToggleBriefcase(task.id)}
+                    className={`card-add-btn ${inBriefcase ? 'added' : ''}`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onToggleBriefcase(task.id);
+                    }}
                     title={
                       inBriefcase
                         ? 'Remove from Event Briefcase'
                         : 'Add to Event Briefcase'
                     }
+                    aria-label={
+                      inBriefcase
+                        ? `Remove ${task.title} from briefcase`
+                        : `Add ${task.title} to briefcase`
+                    }
                   >
-                    {inBriefcase ? <Check size={13} /> : <Plus size={13} />}
-                    <span>{inBriefcase ? 'Added' : 'Briefcase'}</span>
+                    {inBriefcase ? <Check size={14} /> : <Plus size={14} />}
                   </button>
                 </div>
 
                 <p className="task-objective">{task.objective}</p>
 
-                <div className="meta-badges">
+                <div className="task-card-meta-row">
                   <span
-                    className={`meta-pill ${
-                      task.constraints.budget_tier === 'free' ? 'free' : ''
-                    }`}
+                    className={
+                      task.constraints.budget_tier === 'free'
+                        ? 'meta-free-text'
+                        : ''
+                    }
                   >
                     {BUDGET_LABELS[task.constraints.budget_tier]}
                   </span>
-                  <span className="meta-pill">
-                    <Users size={11} /> {task.constraints.group_size.min}–
-                    {task.constraints.group_size.max} ·{' '}
-                    {FORMAT_LABELS[task.constraints.group_size.format]}
+                  <span>·</span>
+                  <span>
+                    {task.constraints.group_size.min}–
+                    {task.constraints.group_size.max}
                   </span>
-                  <span className="meta-pill">
-                    <Clock size={11} /> {task.constraints.duration_mins}m
-                  </span>
-                  <span className="meta-pill">
-                    Mess {task.constraints.mess_level}/5
-                  </span>
-                  {task.judging.tie_breaker_suitable && (
-                    <span className="meta-pill crimson">Tie-Breaker</span>
-                  )}
-                  {missingEssentialProps.length > 0 && (
-                    <span className="meta-pill missing">
-                      +{missingEssentialProps.length} missing:{' '}
-                      {missingEssentialProps.join(', ')}
-                    </span>
-                  )}
+                  <span>·</span>
+                  <span>{task.constraints.duration_mins}m</span>
+                  <span>·</span>
+                  <span>Mess {task.constraints.mess_level}/5</span>
                 </div>
 
-                <div className="task-props-line">
-                  <strong>Props:</strong>{' '}
-                  {propNames.length > 0 ? propNames.join(', ') : 'None required'}
-                </div>
-
-                <div className="task-card-footer">
-                  <span style={{ fontSize: 11, color: 'var(--ink-muted)' }}>
-                    {task.constraints.setting.join(' · ')}
-                  </span>
-                  <button
-                    type="button"
-                    className="btn btn-ghost btn-sm"
-                    onClick={() => onSelectTask(task)}
-                  >
-                    Inspect brief →
-                  </button>
-                </div>
+                {(missingEssentialProps.length > 0 ||
+                  task.judging.tie_breaker_suitable ||
+                  isPrize) && (
+                  <div className="card-flags-row">
+                    {isPrize && <span className="quiet-tag">Prize</span>}
+                    {task.judging.tie_breaker_suitable && (
+                      <span className="quiet-tag crimson">Tie-Breaker</span>
+                    )}
+                    {missingEssentialProps.length > 0 && (
+                      <span className="quiet-tag missing">
+                        +{missingEssentialProps.length} missing:{' '}
+                        {missingEssentialProps.join(', ')}
+                      </span>
+                    )}
+                  </div>
+                )}
               </article>
             );
           })}
@@ -217,7 +213,6 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
                 <th>Group</th>
                 <th>Time</th>
                 <th>Mess</th>
-                <th>Props</th>
                 <th style={{ textAlign: 'right' }}>Briefcase</th>
               </tr>
             </thead>
@@ -225,30 +220,27 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
               {visibleResults.map(({ task, missingEssentialProps }) => {
                 const inBriefcase = briefcaseIds.includes(task.id);
                 return (
-                  <tr key={task.id}>
+                  <tr
+                    key={task.id}
+                    onClick={() => onSelectTask(task)}
+                    style={{ cursor: 'pointer' }}
+                  >
                     <td>
-                      <button
-                        type="button"
-                        onClick={() => onSelectTask(task)}
+                      <div
                         style={{
-                          background: 'none',
-                          border: 'none',
-                          padding: 0,
-                          textAlign: 'left',
                           fontFamily: 'var(--font-mono)',
                           fontWeight: 700,
-                          cursor: 'pointer',
                         }}
                       >
                         {task.title}
-                      </button>
+                      </div>
                       <div style={{ fontSize: 12, color: 'var(--ink-muted)' }}>
-                        {task.objective.slice(0, 95)}
-                        {task.objective.length > 95 ? '…' : ''}
+                        {task.objective.slice(0, 100)}
+                        {task.objective.length > 100 ? '…' : ''}
                       </div>
                       {missingEssentialProps.length > 0 && (
                         <span
-                          className="meta-pill missing"
+                          className="quiet-tag missing"
                           style={{ marginTop: 4 }}
                         >
                           +{missingEssentialProps.length} missing:{' '}
@@ -256,39 +248,35 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
                         </span>
                       )}
                     </td>
-                    <td>
-                      <span
-                        className={`meta-pill ${
-                          task.constraints.budget_tier === 'free' ? 'free' : ''
-                        }`}
-                      >
-                        {BUDGET_LABELS[task.constraints.budget_tier]}
-                      </span>
+                    <td style={{ whiteSpace: 'nowrap' }}>
+                      {BUDGET_LABELS[task.constraints.budget_tier]}
                     </td>
                     <td style={{ whiteSpace: 'nowrap' }}>
                       {task.constraints.group_size.min}–
-                      {task.constraints.group_size.max}
-                      <div style={{ fontSize: 11, color: 'var(--ink-muted)' }}>
-                        {FORMAT_LABELS[task.constraints.group_size.format]}
-                      </div>
+                      {task.constraints.group_size.max}{' '}
+                      <span style={{ color: 'var(--ink-muted)', fontSize: 12 }}>
+                        ({FORMAT_LABELS[task.constraints.group_size.format]})
+                      </span>
                     </td>
                     <td style={{ whiteSpace: 'nowrap' }}>
                       {task.constraints.duration_mins}m
                     </td>
                     <td>{task.constraints.mess_level}/5</td>
-                    <td style={{ fontSize: 12, color: 'var(--ink-muted)' }}>
-                      {task.props.length > 0
-                        ? task.props.map((p) => p.item).join(', ')
-                        : 'None'}
-                    </td>
                     <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
                       <button
                         type="button"
-                        className={`btn btn-sm ${inBriefcase ? 'btn-primary' : ''}`}
-                        onClick={() => onToggleBriefcase(task.id)}
+                        className={`card-add-btn ${inBriefcase ? 'added' : ''}`}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onToggleBriefcase(task.id);
+                        }}
+                        aria-label={
+                          inBriefcase
+                            ? 'Remove from Event Briefcase'
+                            : 'Add to Event Briefcase'
+                        }
                       >
-                        {inBriefcase ? <Check size={13} /> : <Plus size={13} />}
-                        <span>{inBriefcase ? 'Added' : 'Add'}</span>
+                        {inBriefcase ? <Check size={14} /> : <Plus size={14} />}
                       </button>
                     </td>
                   </tr>
@@ -300,13 +288,14 @@ export const TaskBrowser: React.FC<TaskBrowserProps> = ({
       )}
 
       {remaining > 0 && (
-        <div style={{ textAlign: 'center', marginTop: 22 }}>
+        <div style={{ textAlign: 'center', marginTop: 28 }}>
           <button
             type="button"
-            className="btn btn-ink"
+            className="btn"
             onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
           >
-            Load {Math.min(PAGE_SIZE, remaining)} more ({remaining} remaining)
+            Load {Math.min(PAGE_SIZE, remaining)} more ({remaining.toLocaleString()}{' '}
+            remaining)
           </button>
         </div>
       )}

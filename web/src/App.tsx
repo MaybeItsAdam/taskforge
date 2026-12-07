@@ -9,6 +9,7 @@ import {
   serializeFiltersToURL,
 } from './utils/filterEngine';
 import { WaxSeal } from './components/WaxSeal';
+import { HomeView } from './components/HomeView';
 import { FilterSidebar } from './components/FilterSidebar';
 import { TaskBrowser } from './components/TaskBrowser';
 import { TaskDetailDrawer } from './components/TaskDetailDrawer';
@@ -19,7 +20,7 @@ import { ScoreboardView } from './components/ScoreboardView';
 const BRIEFCASE_STORAGE_KEY = 'taskforge.briefcase.v1';
 const SCOREBOARD_STORAGE_KEY = 'taskforge.scoreboard.v1';
 
-type TabId = 'browse' | 'briefcase' | 'scoreboard';
+type TabId = 'home' | 'browse' | 'briefcase' | 'scoreboard';
 
 function readStoredJSON<T>(key: string, fallback: T): T {
   try {
@@ -35,7 +36,9 @@ export const App: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const [tab, setTab] = useState<TabId>('browse');
+  const [tab, setTab] = useState<TabId>(() =>
+    window.location.search.length > 1 ? 'browse' : 'home'
+  );
   const [filters, setFilters] = useState<FilterState>(() =>
     parseFiltersFromURL(window.location.search)
   );
@@ -150,7 +153,7 @@ export const App: React.FC = () => {
         <button
           type="button"
           className="brand-lockup"
-          onClick={() => setTab('browse')}
+          onClick={() => setTab('home')}
         >
           <WaxSeal size={34} label="TF" />
           <div>
@@ -214,6 +217,15 @@ export const App: React.FC = () => {
             <p>{error}</p>
           </div>
         </div>
+      ) : tab === 'home' ? (
+        <HomeView
+          totalTasks={tasks.length}
+          onBrowseAll={() => setTab('browse')}
+          onApplyPreset={(preset) => {
+            setFilters((prev) => ({ ...prev, ...preset }));
+            setTab('browse');
+          }}
+        />
       ) : tab === 'browse' ? (
         <div
           className={`workspace-grid no-print ${
