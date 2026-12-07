@@ -802,12 +802,6 @@
         "substitutes": []
       },
       {
-        "item": "bucket",
-        "qty": null,
-        "essential": true,
-        "substitutes": []
-      },
-      {
         "item": "stopwatch",
         "qty": 1,
         "essential": true,
@@ -4256,14 +4250,7 @@
       ],
       "requires_video": false
     },
-    "props": [
-      {
-        "item": "string",
-        "qty": null,
-        "essential": true,
-        "substitutes": []
-      }
-    ],
+    "props": [],
     "judging": {
       "scoring_type": "subjective",
       "win_condition": "Host awards 1–5 points for best prize.",
@@ -5044,14 +5031,7 @@
       ],
       "requires_video": false
     },
-    "props": [
-      {
-        "item": "bucket",
-        "qty": null,
-        "essential": true,
-        "substitutes": []
-      }
-    ],
+    "props": [],
     "judging": {
       "scoring_type": "subjective",
       "win_condition": "Host awards 1–5 points for best prize.",
@@ -5099,12 +5079,6 @@
     "props": [
       {
         "item": "bucket",
-        "qty": null,
-        "essential": true,
-        "substitutes": []
-      },
-      {
-        "item": "ball",
         "qty": null,
         "essential": true,
         "substitutes": []

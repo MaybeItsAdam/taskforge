@@ -87,11 +87,23 @@ def extract_summary(wikitext: str) -> str:
     return strip_wikitext(m.group(1))[:400]
 
 
-def detect_props(text: str) -> list[dict[str, Any]]:
+def is_negated_in_brief(prop_name: str, text: str) -> bool:
+    lower = text.lower()
+    base = re.escape(prop_name.rstrip("s"))
+    pattern = (
+        rf"\b(?:without|no|not|never|don't|do not|cannot|can't|may not|must not|except)\b"
+        rf"(?:\s+\w+){{0,4}}\s+{base}s?\b"
+    )
+    return bool(re.search(pattern, lower))
+
+
+def detect_props(text: str, is_prize: bool = False) -> list[dict[str, Any]]:
+    if is_prize:
+        return []
     lower = text.lower()
     props: list[dict[str, Any]] = []
     for kw in COMMON_PROP_KEYWORDS:
-        if re.search(rf"\b{re.escape(kw)}s?\b", lower):
+        if re.search(rf"\b{re.escape(kw)}s?\b", lower) and not is_negated_in_brief(kw, text):
             props.append(
                 {
                     "item": kw,
@@ -244,7 +256,7 @@ def main() -> int:
             origin = f"Taskmaster UK · {episode_text or series_label}"
 
             summary = extract_summary(wikitext)
-            props = detect_props(f"{objective} {summary}")
+            props = detect_props(f"{objective} {summary}", is_prize=is_prize)
             budget_tier = "free" if (is_prize or len(props) <= 1) else "low"
             est_cost = 0 if budget_tier == "free" else 3
 

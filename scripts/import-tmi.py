@@ -347,7 +347,23 @@ def parse_duration_mins(brief: str, task_format: str | None) -> int:
     return 15
 
 
-def extract_props(noun_tags: list[str], brief: str) -> list[dict[str, Any]]:
+def is_negated_in_brief(prop_name: str, brief: str) -> bool:
+    lower = brief.lower()
+    base = re.escape(prop_name.rstrip("s"))
+    pattern = (
+        rf"\b(?:without|no|not|never|don't|do not|cannot|can't|may not|must not|except)\b"
+        rf"(?:\s+\w+){{0,4}}\s+{base}s?\b"
+    )
+    return bool(re.search(pattern, lower))
+
+
+def extract_props(
+    noun_tags: list[str], brief: str, task_format: str | None = None
+) -> list[dict[str, Any]]:
+    # Prize tasks require players to bring an item from home, not host-supplied props
+    if task_format == "prize":
+        return []
+
     seen: set[str] = set()
     props: list[dict[str, Any]] = []
 
@@ -357,6 +373,8 @@ def extract_props(noun_tags: list[str], brief: str) -> list[dict[str, Any]]:
             continue
         norm = PROP_NORMALIZATION.get(low, low.replace("-", " "))
         if norm in NON_PROP_NOUNS or norm in seen:
+            continue
+        if is_negated_in_brief(norm, brief) or is_negated_in_brief(low.replace("-", " "), brief):
             continue
         seen.add(norm)
         props.append(
@@ -566,7 +584,7 @@ def main() -> int:
         task_format = t.get("task_format") or "filmed"
         noun_tags = split_pipes(t.get("noun_tags"))
         space_ids = split_pipes(t.get("spaces"))
-        props = extract_props(noun_tags, objective)
+        props = extract_props(noun_tags, objective, task_format)
         budget_tier, est_cost = estimate_budget(noun_tags, props, task_format)
         duration_mins = parse_duration_mins(objective, task_format)
         mess_level = estimate_mess(noun_tags, props, objective)

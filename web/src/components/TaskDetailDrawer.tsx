@@ -91,17 +91,19 @@ export const TaskDetailDrawer: React.FC<TaskDetailDrawerProps> = ({
               <span>Official Task Brief (Read Aloud)</span>
             </div>
             <div>{task.objective}</div>
-            <div
-              style={{
-                marginTop: 12,
-                fontSize: 12,
-                color: 'var(--ink-muted)',
-                borderTop: '1px dashed var(--border)',
-                paddingTop: 8,
-              }}
-            >
-              Your time starts now.
-            </div>
+            {!task.tags.includes('prize') && (
+              <div
+                style={{
+                  marginTop: 12,
+                  fontSize: 12,
+                  color: 'var(--ink-muted)',
+                  borderTop: '1px dashed var(--border)',
+                  paddingTop: 8,
+                }}
+              >
+                Your time starts now.
+              </div>
+            )}
           </div>
 
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
